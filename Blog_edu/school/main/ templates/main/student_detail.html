@@ -1,0 +1,15 @@
+{% extends 'main/base.html' %}
+
+{% block content %}
+<h2>{{ student.full_name }}</h2>
+<img src="{{ student.photo.url }}" style="width:300px" alt="">
+
+<ul>
+    <li>Yoshi: {{ student.age }}</li>
+    <li>Guruh: {{ student.group }}</li>
+</ul>
+
+<p>{{ student.bio }}</p>
+
+<a href="/">⬅ Orqaga</a>
+{% endblock %}
